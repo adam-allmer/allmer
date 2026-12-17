@@ -12,7 +12,7 @@ Results-driven Mechanical Engineer with six years of expertise in quality and ma
 
 ## Engineering Work Experience
 
-### Quality Engineer II
+### Quality Engineer Sr
 
 _Bobcat Company | May 2020 – Present_
 

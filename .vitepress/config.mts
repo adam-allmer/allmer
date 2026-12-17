@@ -23,7 +23,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'About', link: '/about/' },
       { text: 'Kaiser', link: '/kaiser/' },
-      { text: 'Blog', link: '/blog/' },
+      { text: 'Writing', link: '/writing/' },
       { text: 'Contact', link: '/contact/' }
     ],
 
@@ -49,12 +49,15 @@ export default defineConfig({
           { text: 'Kaiser\'s Pics', link: '/kaiser/kaisers-pics' }
         ]
       }],
-      '/blog/': [{
-        text: 'Blog',
+      '/writing/': [{
+        text: 'Writing',
         items: [
-          { text: 'Blog', link: '/blog/' },
-          { text: 'Web Development', link: '/blog/web-dev' },
-          //{ text: 'Music', link: '/blog/music' }
+          { text: 'Writing', link: '/writing/' },
+          { text: 'Web Development', link: '/writing/web-dev' },
+          { text: 'Music', link: '/writing/music' },
+          { text: 'Scavenger Developer', link: '/writing/sd' },
+          //{ text: 'Smart Speaker', link: '/writing/smart-speaker' },
+          //{ text: 'Template Blog Post', link: '/writing/template' }
         ]
       }]
     },

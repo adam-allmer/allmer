@@ -7,12 +7,12 @@ lastUpdated: true
 
 ## I am Adam Allmer
 
-- Quality Engineer II at Bobcat Company
+- Quality Engineer Sr at Bobcat Company
 - Captain in the United States Marine Corps
 - Mechanical Engineering B.S. from North Dakota State University
 - Professional Photographer
 - Amateur Bullrider
-- *Poverty* Developer<sup>TM</sup>
+- *Scavenger* Developer<sup>TM</sup>
 
 ## Experience
 
