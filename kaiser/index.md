@@ -1,6 +1,8 @@
 ---
 layout: doc
 lastUpdated: true
+title: About Kaiser
+description: Photos and stories about my dog, Kaiser.
 ---
 
 # <center>About Kaiser</center>

@@ -1,9 +1,9 @@
 ---
-title: "Template Blog Post"
+title: Template Blog Post
 layout: doc
 publish: 2024-04-16
-lastUpdated: 2024-02-29
-description: "This is the template page for the blog."
+lastUpdated: true
+description: This is the template page for the blog.
 tags:
   - blog
   - template

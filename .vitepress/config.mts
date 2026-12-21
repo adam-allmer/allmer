@@ -5,11 +5,41 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Allmer.io",
-  description: "Adam Allmer's personal website",
+  description: "The personal website of Adam Allmer. Explore my projects, technical interests, experiences, and occasional writing.",
   head: [["link", { rel: "icon", href: "/favicon.ico" }]],
   sitemap: {
-    hostname: 'https://allmer.io',
+    hostname: 'https://www.allmer.io',
     lastmodDateOnly: true
+  },
+  transformPageData(pageData) {
+    const canonicalUrl = new URL(
+      pageData.relativePath
+        .replace(/index\.md$/, '')
+        .replace(/\.md$/, ''),
+      'https://www.allmer.io/'
+    ).href;
+
+    pageData.frontmatter.head ??= [];
+    // Open Graph metadata
+    const pageTitle = pageData.title || 'Adam Allmer';
+    const pageDescription =
+      pageData.description ||
+      "Adam Allmer's personal website featuring projects, interests, and occasional writing.";
+      
+    pageData.frontmatter.head.push(
+      ['meta', { property: 'og:type', content: 'website' }],
+      ['meta', { property: 'og:title', content: pageTitle }],
+      ['meta', { property: 'og:description', content: pageDescription }],
+      ['meta', { property: 'og:url', content: canonicalUrl }],
+      ['meta', { name: 'twitter:card', content: 'summary' }]
+    );
+    pageData.frontmatter.head.push([
+      'link',
+      {
+        rel: 'canonical',
+        href: canonicalUrl
+      }
+    ]);
   },
   markdown: {
     config: (md) => {

@@ -1,9 +1,9 @@
 ---
-title: "Web Development"
+title: Web Development
 layout: doc
 publish: 2024-04-16
-lastUpdated: 2024-04-16
-description: "Overview of my web development journey"
+lastUpdated: true
+description: Overview of my web development journey
 tags:
   - blog
   - template

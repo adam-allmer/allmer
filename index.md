@@ -1,7 +1,8 @@
 ---
 layout: home
 lastUpdated: false
-title: Adam
+title: Adam Allmer
+description: Personal website featuring my projects, interests, and occasional writing.
 
 hero:
   name: "Adam Allmer"

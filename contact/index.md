@@ -3,6 +3,8 @@ Layout: page
 Outline: false
 aside: false
 lastUpdated: false
+title: Contact Adam Allmer
+description: Get in touch with me through my personal website.
 ---
 
 # Contact Me
@@ -11,11 +13,10 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
 
 ## Reach Out
 
-- **Email:** [adam-allmer@outlook.com](mailto:adam-allmer+web@outlook.com)
-- **Phone:** [701.630.6309](tel:+17016306309)
+- **Email:** [adam-allmer@outlook.com](mailto:adam-allmer+website@outlook.com)
+- **Phone:** [701.269.8544](tel:+17012698544)
 
 ## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/adamallmer)
-- [Instagram](https://www.instagram.com/ajallmer/)
 - [GitHub](https://github.com/adam-allmer)

@@ -1,4 +1,6 @@
 ---
+title: Pictures of Kaiser
+description: Enjoy lovely photos of a good boy.
 layout: doc
 lastUpdated: true
 aside: false

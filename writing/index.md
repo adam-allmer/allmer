@@ -1,9 +1,10 @@
 ---
-title: Blog
 lastUpdated: true
 layout: doc
 aside: false
 next: true
+title: 	Writing by Adam Allmer
+description: Occasional articles about technology, projects, and whatever catches my interest.
 ---
 
 # Blog
