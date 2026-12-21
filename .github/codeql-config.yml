@@ -1,0 +1,9 @@
+name: Allmer CodeQL Configuration
+
+paths:
+  - .vitepress
+
+paths-ignore:
+  - .vitepress/dist
+  - .vitepress/cache
+  - node_modules
