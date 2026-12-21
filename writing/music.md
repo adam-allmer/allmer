@@ -1,9 +1,9 @@
 ---
-title: "Music"
+title: Music
 layout: doc
 published: 2026-12-17
-lastUpdated: 2026-12-17
-description: "I survive because of music."
+lastUpdated: true
+description: I survive because of music.
 tags:
   - audio
   - raspberry pi

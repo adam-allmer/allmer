@@ -1,7 +1,10 @@
 ---
 layout: doc
 lastUpdated: true
+title: About Adam Allmer
+description: Learn about Adam Allmer, his background, professional experience, technical interests, and personal projects.
 ---
+
 
 # Hello!
 

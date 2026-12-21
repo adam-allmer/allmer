@@ -1,4 +1,6 @@
 ---
+title: Scavenger Developer
+description: My thoughts on struggling to get the resources to develop.
 layout: doc
 outline: false
 lastUpdated: true

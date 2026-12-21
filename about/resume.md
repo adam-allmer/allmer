@@ -2,6 +2,8 @@
 layout: doc
 outline: [2, 3]
 lastUpdated: true
+title: Resume | Adam Allmer
+description: Check out Adam Allmer's resume online.
 ---
 
 # Adam Allmer
