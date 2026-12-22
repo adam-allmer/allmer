@@ -19,7 +19,7 @@ hero:
 features:
   - title: Occupation
     icon: 🔧
-    details: I am a Quality Engineer II at Bobcat Company
+    details: I am a Quality Engineer Sr at Bobcat Company
   - title: Location
     icon: 🗺
     details: Wahpeton, ND
